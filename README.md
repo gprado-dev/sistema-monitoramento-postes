@@ -23,13 +23,24 @@ O desenvolvimento do código-fonte foi realizado individualmente, como parte de 
 - Funções
 - Validação de entradas
 
+## Estrutura do repositório
+
+```text
+sistema-monitoramento-postes/
+│
+├── src/
+│   └── smp-mi.c
+│
+└── README.md
+```
+
 ## Requisitos
 
 - Sistema operacional Windows.
-- Compilador C, como GCC (MinGW-w64).
-- Terminal para execução do programa.
+- Code::Blocks com compilador GCC (MinGW) ou GCC instalado e disponível no PATH.
+- Terminal para execução pelo método de compilação manual.
 
-## Como compilar e executar
+## Como compilar e executar pelo terminal
 
 Com o GCC instalado e disponível no PATH, abra o terminal na pasta principal do projeto.
 
@@ -44,6 +55,14 @@ gcc src/smp-mi.c -o smp-mi.exe
 ```powershell
 .\smp-mi.exe
 ```
+
+## Como abrir no Code::Blocks
+
+1. Abra o Code::Blocks.
+2. Crie um novo projeto do tipo **Console Application**.
+3. Selecione a linguagem **C**.
+4. Adicione ao projeto o arquivo `src/smp-mi.c` disponível neste repositório.
+5. Compile e execute utilizando as opções **Build** e **Run** do Code::Blocks.
 
 ## Contexto acadêmico
 
